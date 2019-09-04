@@ -1,4 +1,3 @@
-# Artist
 ### An artist object
 
 [![INFO](https://img.shields.io/badge/-INFO-blue.svg?style=for-the-badge)](#INFO) [![ACTIONS](https://img.shields.io/badge/-ACTIONS-blue.svg?style=for-the-badge)](#ACTIONS) [![ARTIST METHODS](https://img.shields.io/badge/-ARTIST%20METHODS-blue.svg?style=for-the-badge)](#artist-methods)

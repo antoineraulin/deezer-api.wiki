@@ -1,3 +1,5 @@
 - [home](https://github.com/antoineraulin/deezer-api/wiki/home)
    - [Album](https://github.com/antoineraulin/deezer-api/wiki/album)
    - [Artist](https://github.com/antoineraulin/deezer-api/wiki/artist)
+   - [Chart](https://github.com/antoineraulin/deezer-api/wiki/chart)
+   - [Comment](https://github.com/antoineraulin/deezer-api/wiki/comment)

@@ -1,4 +1,3 @@
-# Album
 ### An album object
 
 [![INFO](https://img.shields.io/badge/-INFO-blue.svg?style=for-the-badge)](#INFO) [![ACTIONS](https://img.shields.io/badge/-ACTIONS-blue.svg?style=for-the-badge)](#ACTIONS) [![ALBUM METHODS](https://img.shields.io/badge/-ALBUM%20METHODS-blue.svg?style=for-the-badge)](#album-methods)
