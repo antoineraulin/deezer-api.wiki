@@ -1,0 +1,2 @@
+- [home](https://github.com/antoineraulin/deezer-api/wiki/home)
+   - [Album](https://github.com/antoineraulin/deezer-api/wiki/album)
